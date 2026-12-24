@@ -1,0 +1,15 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "HexagonalIdentifyingCodes.hex_identifying_code_upper_bound",
+    "HexagonalIdentifyingCodes.exists_identifying_code_density_le_53_126",
+    "HexagonalIdentifyingCodes.hex_grid_identifying_code_density_le"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
